@@ -658,7 +658,7 @@
     "rowSpacingCm": 100,
     "heightCm": 175,
     "companions": [
-      "horseradish-2"
+      "horseradish"
     ],
     "source": {
       "origin": "OpenFarm.cc",
@@ -981,7 +981,6 @@
     "companions": [
       "fernleaf-dill",
       "lemon-balm",
-      "lemon-balm-1",
       "thai-basil"
     ],
     "source": {
@@ -1126,7 +1125,7 @@
     "rowSpacingCm": 60,
     "heightCm": 75,
     "companions": [
-      "dill-1"
+      "dill"
     ],
     "source": {
       "origin": "OpenFarm.cc",
@@ -1479,7 +1478,7 @@
     "sowingMethod": "Direct seed using a broadcast method",
     "companions": [
       "quandong",
-      "squash-1"
+      "squash"
     ],
     "source": {
       "origin": "OpenFarm.cc",
@@ -3042,7 +3041,7 @@
     "rowSpacingCm": 45,
     "heightCm": 75,
     "companions": [
-      "dill-1",
+      "dill",
       "thyme"
     ],
     "source": {
@@ -3307,7 +3306,7 @@
     "spreadCm": 350,
     "heightCm": 350,
     "companions": [
-      "lemon-balm-1"
+      "lemon-balm"
     ],
     "source": {
       "origin": "OpenFarm.cc",
@@ -4108,7 +4107,7 @@
       "brussels-sprouts",
       "cabbage",
       "carrot",
-      "kale-1",
+      "kale",
       "kohlrabi",
       "strawberry",
       "tiny-tim-tomato"
@@ -4672,7 +4671,7 @@
     "rowSpacingCm": 92,
     "heightCm": 75,
     "companions": [
-      "horseradish-2"
+      "horseradish"
     ],
     "source": {
       "origin": "OpenFarm.cc",
@@ -5068,7 +5067,7 @@
     "rowSpacingCm": 12,
     "heightCm": 150,
     "companions": [
-      "turnip-2"
+      "turnip"
     ],
     "source": {
       "origin": "OpenFarm.cc",
@@ -5109,7 +5108,7 @@
     "heightCm": 70,
     "companions": [
       "amberique-bean",
-      "kale-1"
+      "kale"
     ],
     "source": {
       "origin": "OpenFarm.cc",
@@ -5779,7 +5778,7 @@
     "rowSpacingCm": 30,
     "heightCm": 100,
     "companions": [
-      "groundnut-1"
+      "groundnut"
     ],
     "source": {
       "origin": "OpenFarm.cc",
